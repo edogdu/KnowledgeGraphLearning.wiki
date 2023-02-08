@@ -1,4 +1,4 @@
-# KnowledgeGraphLearning Project
+# Knowledge Graph Learning for Cybersecurity Project
 
 ## Goals
 - Develop a KG of cybersecurity
